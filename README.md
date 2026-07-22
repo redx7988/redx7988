@@ -15,5 +15,5 @@ I am a 2nd-year Computer Science and Engineering student at SRM Institute of Sci
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ritikra94@gmail.com)
 
 ### 📊 GitHub Activity
-![Ritik's GitHub Stats](https://github-readme-stats.vercel.app/api?username=redx7988&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=redx7988&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats-three-beta-36.vercel.app/api?username=redx7988&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats-three-beta-36.vercel.app/api/top-langs/?username=redx7988&layout=compact&theme=radical)
