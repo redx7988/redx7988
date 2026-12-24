@@ -15,9 +15,6 @@ I am a 2nd-year Computer Science and Engineering student at SRM Institute of Sci
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ritikra94@gmail.com)
 
 ### 📊 GitHub Activity
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-  <img alt="3D Contribution City" src="./profile-3d-contrib/profile-night-view.svg" />
-</picture>
-![GitCity](https://gitcity.natrajx.in/api/svg?username=redx7988)
+<a href="https://gitcity.natrajx.in/redx7988">
+  <img src="https://gitcity.natrajx.in/api/svg?u=redx7988&theme=matrix" alt="My GitCity Skyline" width="100%" />
+</a>
