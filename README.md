@@ -20,3 +20,4 @@ I am a 2nd-year Computer Science and Engineering student at SRM Institute of Sci
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
   <img alt="3D Contribution City" src="./profile-3d-contrib/profile-night-view.svg" />
 </picture>
+![GitCity](https://gitcity.natrajx.in/api/svg?username=redx7988)
