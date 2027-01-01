@@ -1,20 +1,20 @@
-# Hi there 👋, I'm Ritik Raj
+<p align="center">
+  <a href="https://gitbanner-sigma.vercel.app/api/banner">
+    <img src="https://gitbanner-sigma.vercel.app/api/banner" width="100%" alt="Ritik Raj - Interactive 3D Pixel City" />
+  </a>
+</p>
 
-I am a 2nd-year Computer Science and Engineering student at SRM Institute of Science and Technology. I am highly motivated, constantly eager to learn about new technologies, and passionate about solving complex problems. 
-
-🌱 **Current Focus:** Deep-diving into Data Structures and Algorithms (DSA) preparation. I am earger to connect with new people. You find my contact below
-
-### 🛠️ Languages & Tools
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-
-### 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritik-raj-347546371)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ritikra94@gmail.com)
-
-### 📊 GitHub Activity
-<a href="https://gitcity.natrajx.in/redx7988">
-  <img src="https://gitcity.natrajx.in/api/svg?u=redx7988&theme=matrix" alt="My GitCity Skyline" width="100%" />
-</a>
+<p align="center">
+  <a href="https://gitbanner-sigma.vercel.app/api/banner">
+    <img src="https://img.shields.io/badge/3D_City-Click_Buildings-5ce1e6?style=for-the-badge" alt="Interactive 3D City" />
+  </a>
+  <a href="https://www.linkedin.com/in/redx7988">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ritikra94@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://redx7988.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0B1026?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
